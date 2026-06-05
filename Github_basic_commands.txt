@@ -1,0 +1,26 @@
+//global configuration for our system
+git config --global user.name "name"
+git config --global user.email "email@female.com"
+git config --global core.editor "code --wait"
+git config --global core.autocrlf
+
+git log-oneline => to know current status of saved points
+git reset --hard HEAD~1 => to goes back one step
+git status -s => check kr skte ho aap konsi file kis stage mein hai
+git log --oneline --graph => check kr skte ho aap kitne saved checkpoints hai
+
+git branch feature/navbar => to create a new branch
+git branch                => to get the status of branch in which branch to are currently
+git branch switch feature/navbar => to switch between one branch to other
+git merge feture/navbar   => to merge one branch into other
+git branch -d feture/navbar => to delete a existing branch
+git switch -C feture/add-footer => firstly create a branch and then switch into it
+git stash                 => code is not added/commited on taken in the memore(like a draft)
+git stash apply           => if we want back our un-added or un-commited code 
+git stash clear           => to clean the stashed code from the git memory
+
+
+git clone url             => to clone project
+git fetch                 => to know about any new branch is created or not
+git push origin branch_name =>to push code on the branch
+git pull                  => to fetch and merge with one command
