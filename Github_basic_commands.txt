@@ -15,7 +15,7 @@ git branch switch feature/navbar => to switch between one branch to other
 git merge feture/navbar   => to merge one branch into other
 git branch -d feture/navbar => to delete a existing branch
 git switch -C feture/add-footer => firstly create a branch and then switch into it
-git stash                 => code is not added/commited on taken in the memore(like a draft)
+git stash                 => code is not added/commited on taken in the memory(like a draft)
 git stash apply           => if we want back our un-added or un-commited code 
 git stash clear           => to clean the stashed code from the git memory
 
